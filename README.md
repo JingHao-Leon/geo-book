@@ -1,10 +1,36 @@
+<div align="center">
+
 # 从 SEO 到 GEO：AI 时代的搜索优化实战手册
+
+**一本基于真实实验数据的搜索优化实战小书**
+
+[![在线阅读](https://img.shields.io/badge/在线阅读-GitHub_Pages-blueviolet?logo=gitbook&logoColor=white)](https://jinghao-leon.github.io/geo-book/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![mdBook](https://img.shields.io/badge/构建-mdBook-181825?logo=rust)](book.toml)
+[![原始数据](https://img.shields.io/badge/原始数据-geo--research--cn-orange?logo=github)](https://github.com/JingHao-Leon/geo-research-cn)
+
+</div>
 
 ![本书封面](images/cover.png)
 
-一本基于真实实验数据的搜索优化小书。不是翻译国外的概念文章，而是 2026 年 8 月用真实浏览器对**豆包、DeepSeek、腾讯元宝、通义千问、文心一言、Kimi** 六大国产 AI 引擎做了 12 题 × 6 引擎实测 + 97 次多次采样之后，写出来的实战总结。
+这不是又一本翻译国外概念文章的书。2026 年 8 月 5 日，我们用真实浏览器对**豆包、DeepSeek、腾讯元宝、通义千问、文心一言、Kimi** 六大国产 AI 引擎做了 12 题 × 6 引擎逐字实测（72 次回答全文采集）+ 97 次多次采样，在此基础上写成的实战总结。
 
 全书约 6 万字，覆盖搜索优化的完整演进线：**SEO → LSO → VSO → AEO → GEO**，每个概念配生活化比喻，每个论点配真实案例。
+
+## 快速开始
+
+**在线阅读（推荐）**：[jinghao-leon.github.io/geo-book](https://jinghao-leon.github.io/geo-book/)，支持全文搜索与暗色主题。
+
+**本地运行**——本仓库本身就是 mdBook 源码（`src = "."`）：
+
+```bash
+# 安装 mdBook（任选其一）
+cargo install mdbook        # 或 brew install mdbook
+
+git clone https://github.com/JingHao-Leon/geo-book.git
+cd geo-book
+mdbook serve --open         # 自动打开 http://localhost:3000
+```
 
 ## 目录
 
@@ -29,11 +55,26 @@
 - 六引擎单次实测（12 题 × 6 = 72 次回答全文采集）+ 多次采样 97 次（元宝 54 / DeepSeek 32 / 豆包 11）
 - 原始数据与研究过程见配套仓库 [geo-research-cn](https://github.com/JingHao-Leon/geo-research-cn) 与在线报告 [jinghao-leon.github.io/geo-research-cn](https://jinghao-leon.github.io/geo-research-cn/)
 
+## 局限与数据边界
+
+> [!NOTE]
+> 本书坦诚标注每条结论的证据强度，请按"方向性结论"而非"统计铁律"使用。
+
+- **单账号采样**：AI 回答具有随机性，引用行为结论应视为方向性参考
+- **多次采样未全部完成**：DeepSeek 连续提问约 30 次后触发平台风控，采样中止；千问与文心的多次采样未做，豆包仅覆盖 3 题（11 次）
+- **数据采集于 2026-08-05 单日**：各引擎的检索与引用行为会随时间变化
+- **行业覆盖有限**：12 题集中在广告电商与教育两个行业，其他行业需自行验证
+- **第 11 章为趋势推演**：非实测结论，章内已明确标注
+
 ## 阅读说明
 
 - 第 1–4 章是演进史，通用知识为主；第 5 章起进入 GEO 正题，全部基于实测
-- 所有实验数据均可回溯到原始记录；第 11 章为趋势推演，章内已明确标注
+- 所有实验数据均可回溯到原始记录
 - 赶时间的读者：前言 → 第 5 章 → 第 6 章 → 你所在行业的实战章 → 第 10 章
+
+## License
+
+本书内容以 [MIT License](LICENSE) 发布。
 
 ---
 
